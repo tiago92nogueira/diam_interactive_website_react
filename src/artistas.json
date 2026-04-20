@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "The Black Mamba",
+    "imagem": "/images/bm.jpg",
+    "data": "13/jun às 21:00",
+    "descricao": "Banda portuguesa de rock e soul, conhecida por representar Portugal no Eurovision 2021 com a música Love Is On My Side."
+  },
+  {
+    "nome": "Expensive Soul",
+    "imagem": "/images/es.jpg",
+    "data": "13/jun às 22:00",
+    "descricao": "Banda portuguesa de R&B e soul formada em Lisboa, conhecida pelos seus ritmos envolventes e letras emotivas."
+  },
+  {
+    "nome": "Dead Combo",
+    "imagem": "/images/dc.jpeg",
+    "data": "14/jun às 21:00",
+    "descricao": "Duo português de fado-noir e surf music formado em Lisboa, reconhecido internacionalmente pelo seu som único."
+  }
+]
